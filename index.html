@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Campus Books</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>used books market</h1>
+    <p>Buy & sell used books • Fast • Free • On Campus</p>
+    <button id="theme-toggle">Dark Mode</button>
+  </header>
+
+  <main class="container">
+    <section class="form-section">
+      <h2>Post a Book</h2>
+      <form id="book-form">
+        <div class="form-grid">
+          <input type="text" name="title" placeholder="Book Title" required />
+          <input type="text" name="author" placeholder="Author" required />
+          <input type="number" name="price" placeholder="Price in ₹" required />
+          <select name="condition" required>
+            <option value="" disabled selected>Condition</option>
+            <option>New</option>
+            <option>Like New</option>
+            <option>Good</option>
+            <option>Used</option>
+          </select>
+          <input type="text" name="seller" placeholder="Your Name" required />
+          <input type="text" name="contact" placeholder="WhatsApp / Email" required />
+        </div>
+        <button type="submit">Post Book</button>
+      </form>
+    </section>
+
+    <div class="controls">
+      <input type="text" id="search" placeholder="Search by title, author, or seller..." />
+      <select id="condition-filter">
+        <option style="color:black">All Conditions</option>
+        <option style="color:black">New</option>
+        <option style="color:black">Like New</option>
+        <option style="color:black">Good</option>
+        <option style="color:black">Used</option>
+      </select>
+      <select id="price-sort">
+        <option style="color: black;">Sort by Price</option>
+        <option value="low" style="color:black">Low to High</option>
+        <option value="high" style="color:black">High to Low</option>
+      </select>
+    </div>
+
+    <div id="book-list" class="book-grid"></div>
+    <p class="no-results">No books found yet</p>
+  </main>
+
+  <footer>
+    <p><span id="book-count">0</span> books available right now</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
